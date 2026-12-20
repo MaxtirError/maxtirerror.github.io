@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zelong Lv · 吕泽龙</title>
+<meta name="description" content="Zelong Lv, PhD student at USTC and Microsoft Research Asia. Generative world models, spatial memory and 3D vision.">
+<style>
+:root { --ink:#172e37; --teal:#006c68; --muted:#4b626a; --rule:#d6e1df }
+* { box-sizing:border-box }
+body { margin:auto; padding:0 28px; max-width:1040px; background:#fcfcf9; color:var(--ink); font:16px/1.6 system-ui,sans-serif }
+a { color:var(--teal); text-decoration:underline; text-underline-offset:4px; text-decoration-color:#a7cac5 }
+a:hover { color:#a04724; text-decoration-color:currentColor }
+a:focus-visible { outline:2px solid currentColor; outline-offset:4px }
+nav,footer,.links { display:flex; gap:1.3rem; align-items:center; flex-wrap:wrap }
+nav,footer { padding:20px 0; font-size:.88rem }
+nav { border-bottom:1px solid var(--rule) }
+nav a,footer a { color:inherit; text-decoration:none }
+nav .brand { margin-right:auto; font-size:1.05rem; font-weight:750; letter-spacing:-.03em }
+header { display:grid; grid-template-columns:1.45fr 1fr; gap:3%; align-items:center; padding:56px 0 52px }
+h1,h2,h3,p { margin:0 }
+h1,h2 { font-family:Georgia,serif; font-weight:normal; line-height:1.1; letter-spacing:-.035em }
+h1 { font-size:clamp(2.7rem,6vw,4.7rem); margin-bottom:18px }
+h1 span { display:inline-block; font:400 .38em/1.5 system-ui,sans-serif; color:var(--muted); letter-spacing:.04em; vertical-align:middle; margin-left:.24em }
+header p { max-width:56ch; margin:12px 0; font-size:1.06rem }
+.links { font-size:.9rem; font-weight:600; margin-top:14px }
+header .links { margin-top:23px }
+svg { display:block; width:100%; height:auto }
+section { padding-bottom:44px; scroll-margin-top:20px }
+h2 { font-size:2.05rem; padding-bottom:14px; border-bottom:2px solid var(--ink) }
+article,.award { display:grid; grid-template-columns:166px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--rule) }
+article:last-child,.award:last-child { border-bottom:0 }
+.venue { font-size:.94rem; font-weight:700; color:var(--teal) }
+.venue span { display:block; font-size:.78rem; color:#994321; letter-spacing:.075em; text-transform:uppercase; margin-top:4px }
+h3 { line-height:1.34; font-size:1.25rem; letter-spacing:-.02em; font-weight:670 }
+h3 a { color:inherit; text-decoration:none }
+.authors { font-size:.89rem; line-height:1.6; color:var(--muted); margin:9px 0 }
+.authors strong { color:var(--ink) }
+.award { padding:15px 0 }
+footer { color:var(--muted); border-top:1px solid var(--rule); justify-content:space-between; padding-bottom:32px }
+@media(max-width:720px){
+ body { padding:0 20px }
+ nav { gap:.95rem; font-size:.82rem }
+ header,article,.award { grid-template-columns:1fr; gap:8px }
+ header { padding:36px 0 24px }
+ header svg { max-width:300px; margin:0 auto }
+ .venue span { display:inline; margin-left:10px }
+ section { padding-bottom:28px }
+ h2 { font-size:1.8rem }
+ .links { gap:1rem }
+}
+</style>
+</head>
+<body id="top">
+<nav aria-label="Main"><a class="brand" href="#top">Zelong Lv</a><a href="#research">Research</a><a href="#honors">Honors</a><a href="https://github.com/MaxtirError">GitHub</a></nav>
+<main>
+<header>
+<div>
+<h1>Zelong Lv <span lang="zh">吕泽龙</span></h1>
+<p>I'm a PhD student at the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>, jointly trained at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research Asia</a>.</p>
+<p>I study how generative models represent 3D space. When a camera returns to a room it visited earlier, what should the model remember? My work explores this question through video generation, spatial memory and 3D reconstruction.</p>
+<div class="links"><a href="https://github.com/MaxtirError">GitHub ↗</a><a href="https://dblp.org/pid/395/4064">DBLP ↗</a><a href="#research">Publications ↓</a></div>
+</div>
+<svg aria-hidden="true" viewBox="0 0 400 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <pattern id="grid" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 10 20 0 40 10 20 20Z" stroke="#cddfda" stroke-width=".7"/></pattern>
+ <g id="voxel" stroke="#fcfcf9" stroke-width="1.2" stroke-linejoin="round"><path d="M0 0 32-16 64 0 32 16Z" fill="#85c9ba"/><path d="M0 0 32 16V52L0 36Z" fill="#328a81"/><path d="M32 16 64 0V36L32 52Z" fill="#155763"/></g>
+ <g id="wire" stroke="#387e80" stroke-width="1.2" stroke-linejoin="round"><path d="M0 0 32-16 64 0V36L32 52 0 36ZM0 0 32 16 64 0M32 16V52"/></g>
+</defs>
+<circle cx="281" cy="88" r="49" fill="#fae1c6"/>
+<path d="M0 200 200 100 400 200 200 300Z" fill="url(#grid)"/>
+<path d="M49 202C-32 148 84 107 163 114S381 159 367 217" stroke="#bc602c" stroke-width="1.8" stroke-dasharray="5 5"/>
+<use href="#voxel" x="168" y="126"/><use href="#voxel" x="136" y="142"/><use href="#voxel" x="200" y="142"/>
+<use href="#voxel" x="104" y="158"/><use href="#voxel" x="168" y="158"/><use href="#voxel" x="232" y="158"/>
+<use href="#voxel" x="136" y="174"/><use href="#voxel" x="200" y="174"/><use href="#voxel" x="168" y="190"/>
+<use href="#voxel" x="168" y="90"/><use href="#voxel" x="136" y="106"/><use href="#wire" x="200" y="106"/>
+<use href="#voxel" x="168" y="122"/><use href="#voxel" x="136" y="70"/><use href="#wire" x="168" y="86"/>
+<use href="#wire" x="136" y="34"/><use href="#wire" transform="translate(238 56) scale(.5)"/>
+<use href="#voxel" transform="translate(256 84) scale(.5)"/><use href="#wire" transform="translate(278 117) scale(.5)"/>
+<path d="M49 202C140 273 355 288 367 217" stroke="#bc602c" stroke-width="1.8"/>
+<g stroke="#bc602c" stroke-width="1.5" fill="#fcfcf9"><circle cx="49" cy="202" r="4"/><circle cx="367" cy="217" r="4"/><path d="m106 240 18-35 17 9-30 29Z"/><circle cx="108" cy="242" r="6" fill="#bc602c"/></g>
+</svg>
+</header>
+<section id="research">
+<h2>Selected research</h2>
+<article>
+<div class="venue">ECCV 2026</div>
+<div>
+<h3><a href="https://microsoft.github.io/OctWorld/">OctWorld: Long-Range World-Consistent Video Generation with Octree-Based 3D Mapping</a></h3>
+<p class="authors"><strong>Zelong Lv</strong>, Sicheng Xu, Jianfeng Xiang, Ruicheng Wang, Yue Dong, Yu Deng, Guangzhong Sun, Jiaolong Yang</p>
+<p>I led the project from data preparation through model training and evaluation. I built OctMap, a sparse octree that fuses color and depth into a persistent map, so the model can revisit earlier views during long camera trajectories.</p>
+<div class="links"><a href="https://microsoft.github.io/OctWorld/">Project</a><a href="https://microsoft.github.io/OctWorld/#gallery">Video gallery ↗</a><a href="https://arxiv.org/abs/2609.03919">Paper</a><a href="https://github.com/microsoft/OctWorld">Code</a></div>
+</div>
+</article>
+<article>
+<div class="venue">CVPR 2025<span>Highlight</span></div>
+<div>
+<h3><a href="https://microsoft.github.io/TRELLIS/">TRELLIS: Structured 3D Latents for Scalable and Versatile 3D Generation</a></h3>
+<p class="authors">Jianfeng Xiang, <strong>Zelong Lv</strong>, Sicheng Xu, Yu Deng, Ruicheng Wang, Bowen Zhang, Dong Chen, Xin Tong, Jiaolong Yang</p>
+<p>I trained the mesh decoder that converts structured 3D latents into triangle meshes, using depth and surface normals rendered from multiple viewpoints as supervision.</p>
+<div class="links"><a href="https://microsoft.github.io/TRELLIS/">Project</a><a href="https://huggingface.co/spaces/microsoft/TRELLIS">Demo ↗</a><a href="https://arxiv.org/abs/2412.01506">Paper</a><a href="https://github.com/microsoft/TRELLIS">Code</a></div>
+</div>
+</article>
+</section>
+<section id="collaborations">
+<h2>Collaborative publications</h2>
+<article>
+<div class="venue">CVPR 2026</div>
+<div>
+<h3><a href="https://microsoft.github.io/TRELLIS.2/">TRELLIS.2: Native and Compact Structured Latents for 3D Generation</a></h3>
+<p class="authors">Jianfeng Xiang, Xiaoxue Chen, Sicheng Xu, Ruicheng Wang, <strong>Zelong Lv</strong>, Yu Deng, Hongyuan Zhu, Yue Dong, Hao Zhao, Nicholas Jing Yuan, Jiaolong Yang</p>
+<div class="links"><a href="https://microsoft.github.io/TRELLIS.2/">Project</a><a href="https://arxiv.org/abs/2512.14692">Paper</a><a href="https://github.com/microsoft/TRELLIS.2">Code</a></div>
+</div>
+</article>
+<article>
+<div class="venue">NeurIPS 2025</div>
+<div>
+<h3><a href="https://wangrc.site/MoGe2Page/">MoGe-2: Accurate Monocular Geometry with Metric Scale and Sharp Details</a></h3>
+<p class="authors">Ruicheng Wang, Sicheng Xu, Yue Dong, Yu Deng, Jianfeng Xiang, <strong>Zelong Lv</strong>, Guangzhong Sun, Xin Tong, Jiaolong Yang</p>
+<div class="links"><a href="https://wangrc.site/MoGe2Page/">Project</a><a href="https://arxiv.org/abs/2507.02546">Paper</a><a href="https://github.com/microsoft/MoGe">Code</a></div>
+</div>
+</article>
+</section>
+<section id="honors">
+<h2>Competitive programming &amp; honors</h2>
+<div class="award"><strong>44th worldwide</strong><span><a href="https://icpc.global/worldfinals/scoreboard/2023/scoreboards/47/index.html">47th ICPC World Finals</a> · Team USTC, Luxor, Egypt (2024)</span></div>
+<div class="award"><strong>Gold medal</strong><span>ICPC Asia Shanghai Regional · 22nd place (2021)</span></div>
+<div class="award"><strong>Silver medal</strong><span>46th ICPC Asia-East Continent Final · 85th place</span></div>
+<div class="award"><strong>National Scholarship</strong><span>University of Science and Technology of China (2022)</span></div>
+</section>
+</main>
+<footer><span>Zelong Lv · 吕泽龙</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
